@@ -12,11 +12,11 @@ Skills
 ---
 
 <p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/mosalam05/mosalam05/main/assets/images/Programming-Languages/C.svg" width="40" height="40" alt="C" title="C"/>
-  </a>
   <a href="https://isocpp.org/" target="_blank">
     <img src="https://raw.githubusercontent.com/mosalam05/mosalam05/main/assets/images/Programming-Languages/CPP.svg" width="40" height="40" alt="C++" title="C++"/>
+  </a>
+  <a href="https://www.cprogramming.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/mosalam05/mosalam05/main/assets/images/Programming-Languages/C.svg" width="40" height="40" alt="C" title="C"/>
   </a>
   <a href="https://www.java.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/mosalam05/mosalam05/main/assets/images/Programming-Languages/Java-Light.svg" width="40" height="40" alt="Java" title="Java"/>
