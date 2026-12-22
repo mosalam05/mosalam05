@@ -25,30 +25,29 @@ Skills
     </td>
     <td align="center">
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=light" /><img src="https://skillicons.dev/icons?i=py&theme=light" width="46" height="46" alt="Python" title="Python" /></picture>
-      <img src="https://skillicons.dev/icons?i=cpp" width="46" height="46" alt="C++" title="C++" />
-      <img src="https://skillicons.dev/icons?i=c" width="46" height="46" alt="C" title="C" />
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java&theme=light" /><img src="https://skillicons.dev/icons?i=java&theme=light" width="46" height="46" alt="Java" title="Java" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp" /><img src="https://skillicons.dev/icons?i=cpp" width="46" height="46" alt="C++" title="C++" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c" /><img src="https://skillicons.dev/icons?i=c" width="46" height="46" alt="C" title="C" /></picture>
     </td>
     <td align="center">
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma&theme=light" /><img src="https://skillicons.dev/icons?i=figma&theme=light" width="46" height="46" alt="Figma" title="Figma" /></picture>
-      <img src="https://skillicons.dev/icons?i=ps" width="46" height="46" alt="Photoshop" title="Photoshop" />
-      <img src="https://skillicons.dev/icons?i=ai" width="46" height="46" alt="Illustrator" title="Illustrator" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ps" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ps" /><img src="https://skillicons.dev/icons?i=ps" width="46" height="46" alt="Photoshop" title="Photoshop" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ai" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ai" /><img src="https://skillicons.dev/icons?i=ai" width="46" height="46" alt="Illustrator" title="Illustrator" /></picture>
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=git" width="46" height="46" alt="Git" title="Git" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git" /><img src="https://skillicons.dev/icons?i=git" width="46" height="46" alt="Git" title="Git" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" /><img src="https://skillicons.dev/icons?i=github&theme=light" width="46" height="46" alt="GitHub" title="GitHub" /></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" /><img src="https://skillicons.dev/icons?i=vscode&theme=light" width="46" height="46" alt="VS Code" title="VS Code" /></picture>
     </td>
   </tr>
 </table>
 
-
 GitHub Stats
 ---
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mosalam05&show_icons=true&theme=radical&count_private=true" alt="Mostafa's GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mosalam05&layout=compact&theme=radical&count_private=true&cache_seconds=1800&hide=cmake" alt="Most Used Languages" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mosalam05&show_icons=true&theme=radical&count_private=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=mosalam05&show_icons=true&theme=radical&count_private=true" /><img height="180" src="https://github-readme-stats.vercel.app/api?username=mosalam05&show_icons=true&theme=radical&count_private=true" alt="Mostafa's GitHub Stats" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mosalam05&layout=compact&theme=radical&count_private=true&cache_seconds=1800&hide=cmake" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mosalam05&layout=compact&theme=radical&count_private=true&cache_seconds=1800&hide=cmake" /><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mosalam05&layout=compact&theme=radical&count_private=true&cache_seconds=1800&hide=cmake" alt="Most Used Languages" /></picture>
 </p>
 
 ---
